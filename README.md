@@ -50,9 +50,10 @@ Boutique de livres et formations
       </div>
     </div>
   </section>  <section id="contact">
-    <h2>📩 Contact</h2>
-    <p>Email : contact@monsite.com</p>
-    <p>WhatsApp : +225 00 00 00 00</p>
+    <h2>📩 Contact & Paiement</h2>
+    <p><strong>Nom :</strong> Soro Ibrahim</p>
+    <p><strong>Téléphone / WhatsApp :</strong> 0594799747</p>
+    <p><strong>Moyens de paiement :</strong> MTN Mobile Money • Wave</p>
   </section></div><footer>
   <p>© 2026 – Ma Boutique Digitale</p>
 </footer></body>
